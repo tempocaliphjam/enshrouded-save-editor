@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tempocaliphjam.github.io/enshrouded-save-editor/sitemap.xml

@@ -1,0 +1,17 @@
+enshrouded
+enshrouded-windows
+enshrouded-offline
+enshrouded-tool
+enshrouded-save-windows
+enshrouded-save-offline
+enshrouded-save-tool
+enshrouded-save-editor
+enshrouded-config-editor
+enshrouded-profile-manager
+enshrouded-save-editor-windows
+enshrouded-resource-editor
+enshrouded-skill-editor
+enshrouded-world-state
+enshrouded-backups
+enshrouded-saved-profiles
+enshrouded-quick-restore
